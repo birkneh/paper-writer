@@ -42,3 +42,5 @@ If he attaches new published papers or drafts, read them and update these files:
 ## Output
 
 Short sections go in the chat. For a full manuscript, ask whether he wants a Word file (use the docx skill; when revising his .docx, return it as a .docx with tracked changes if he asks) or a doc. Don't produce a file he hasn't asked for.
+
+**Manuscript formatting.** The title is plain bold text with no line, rule or border under it, and no theme colour. The same goes for headings: no borders or coloured rules anywhere. python-docx's default template puts a blue bottom border on the Title style (`w:pBdr` in `styles.xml`), so remove it, or skip the Title style and use a bold paragraph. Before handing over a .docx, check that `styles.xml` and `document.xml` hold no `w:pBdr` on any style or paragraph you used.
